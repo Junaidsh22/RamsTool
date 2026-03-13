@@ -1,0 +1,8 @@
+streamlit
+python-docx
+pypdf
+speechrecognition
+matplotlib
+nltk
+pillow
+reportlab
